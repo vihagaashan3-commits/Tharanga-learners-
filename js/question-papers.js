@@ -6,7 +6,7 @@ const COLS = [
 
 const T = {
   en: {
-    paper: "Question paper", time: "Time", start: "Start", next: "Next", finish: "Finish",
+    paper: "Question paper", time: "Time", start: "Start", next: "Next", prev: "Prev", finish: "Finish",
     back: "← All papers", score: "Your score", passed: "Passed 🎉",
     failed: "Not passed – keep practising", review: "Review your answers",
     yours: "Your answer", correct: "Correct answer", none: "No answer",
@@ -14,7 +14,7 @@ const T = {
     missing: "This paper is not available in this language yet.",
   },
   si: {
-    paper: "ප්‍රශ්න පත්‍රය", time: "කාලය", start: "ආරම්භ කරන්න", next: "ඊළඟ", finish: "අවසන් කරන්න",
+    paper: "ප්‍රශ්න පත්‍රය", time: "කාලය", start: "ආරම්භ කරන්න", prev: "කලින්", next: "ඊළඟ", finish: "අවසන් කරන්න",
     back: "← සියලු ප්‍රශ්න පත්‍ර", score: "ඔබේ ලකුණු", passed: "සමත් 🎉",
     failed: "අසමත් – තවත් පුහුණු වන්න", review: "පිළිතුරු සමාලෝචනය",
     yours: "ඔබේ පිළිතුර", correct: "නිවැරදි පිළිතුර", none: "පිළිතුරක් නැත",
@@ -22,7 +22,7 @@ const T = {
     missing: "මෙම ප්‍රශ්න පත්‍රය තවම මෙම භාෂාවෙන් නොමැත.",
   },
   ta: {
-    paper: "வினாத்தாள்", time: "நேரம்", start: "தொடங்கு", next: "அடுத்து", finish: "முடி",
+    paper: "வினாத்தாள்", time: "நேரம்", start: "தொடங்கு", prev: "முந்தைய", next: "அடுத்து", finish: "முடி",
     back: "← அனைத்து வினாத்தாள்கள்", score: "உங்கள் மதிப்பெண்", passed: "தேர்ச்சி 🎉",
     failed: "தேர்ச்சி இல்லை – மேலும் பயிற்சி செய்யுங்கள்", review: "பதில்களின் மறுஆய்வு",
     yours: "உங்கள் பதில்", correct: "சரியான பதில்", none: "பதில் இல்லை",
@@ -137,14 +137,21 @@ function showQ() {
       $("opts").querySelectorAll(".opt").forEach((x) => x.classList.toggle("sel", x === b));
     })
   );
+  $("prev").textContent = t().prev;
+  $("prev").hidden = idx === 0;                 // no Prev on the first question
   $("next").textContent = idx === n - 1 ? t().finish : t().next;
   const nx = paper.questions[idx + 1];
   if (nx && nx.img) new Image().src = nx.img;
 }
 
+$("prev").onclick = () => {
+  if (idx > 0) { idx--; showQ(); }
+};
+
 $("next").onclick = () => {
   idx < paper.questions.length - 1 ? (idx++, showQ()) : finish(false);
 };
+
 
 /* ---------- result ---------- */
 function finish(timeUp) {
