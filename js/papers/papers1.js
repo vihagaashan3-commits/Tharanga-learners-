@@ -225,7 +225,7 @@ LOADED[1] = {
         c: 3,
       },
       {
-        img: "images/signs/new.jpg",
+        img: "images/exam/ex11.png",
         q: "At the junction shown in the picture:",
         o: [
           "The three-wheeler can go straight ahead.",
@@ -280,7 +280,7 @@ LOADED[1] = {
         c: 3,
       },
       {
-        img: "images/signs/new.jpg",
+        img: "images/exam/ex12.jpg",
         q: "What does the road marking indicate?",
         o: [
           "The van must turn right.",
@@ -313,7 +313,7 @@ LOADED[1] = {
         c: 3,
       },
       {
-        img: "images/signs/prs29.jpg",
+        img: "images/exam/ex13.jpg",
         q: "A driver entering the T-junction shown in the picture with this vehicle:",
         o: [
           "Must stop.",
@@ -662,7 +662,7 @@ LOADED[1] = {
         c: 3,
       },
       {
-        img: "images/signs/new.jpg",
+        img: "images/exam/ex11.png",
         q: "රූපයේ පෙන්වා ඇති මං සන්ධියේදී",
         o: [
           "ත්‍රිරෝද රථයට කෙලින්ම ඉදිරියට හැකිය.",
@@ -717,7 +717,7 @@ LOADED[1] = {
         c: 3,
       },
       {
-        img: "images/signs/new.jpg",
+        img: "images/exam/ex12.jpg",
         q: "මාර්ග සංඥාවෙන් දැක්වෙන්නේ",
         o: [
           "වැන් රථයට අනිවාර්යෙන් දකුණට හැරවිය හැකිය.",
@@ -750,7 +750,7 @@ LOADED[1] = {
         c: 3,
       },
       {
-        img: "images/signs/prs29.jpg",
+        img: "images/exam/ex13.jpg",
         q: "රූපයේ තිබෙන “T” හැඩයේ මංසන්ධියට ඇතුළු වන මෙම රියදුරා තම වාහනය",
         o: [
           "අනිවාර්යෙන් නතර කළ යුතුය.",
@@ -1099,7 +1099,7 @@ LOADED[1] = {
         c: 3,
       },
       {
-        img: "images/signs/new.jpg",
+        img: "images/exam/e11.jpg",
         q: "படத்தில் காட்டப்பட்டுள்ள சந்திப்பில்:",
         o: [
           "முச்சக்கர வண்டி நேராகச் செல்லலாம்.",
@@ -1154,7 +1154,7 @@ LOADED[1] = {
         c: 3,
       },
       {
-        img: "images/signs/new.jpg",
+        img: "images/exam/ex12.jpg",
         q: "சாலைக் குறியீடு குறிப்பது:",
         o: [
           "வேன் கட்டாயமாக வலப்புறம் திரும்ப வேண்டும்.",
