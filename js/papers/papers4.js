@@ -56,7 +56,7 @@ LOADED[4] = {
                     "You must turn left ahead.",
                     "Turn left and stop.",
                 ],
-                c: 0,
+                c: 2,
             },
             {
                 img: "images/signs/phs6.jpg",
@@ -89,7 +89,7 @@ LOADED[4] = {
                     "Road closed to all vehicles.",
                     "No entry for cars and motorcycles.",
                 ],
-                c: 1,
+                c: 2,
             },
             {
                 img: "images/signs/dws23.jpg",
@@ -230,7 +230,7 @@ LOADED[4] = {
                     "Beyond 10 metres from a fire hydrant.",
                     "Beyond 25 metres from a junction.",
                 ],
-                c: 0,
+                c: 3,
             },
             {
                 q: "You may pass a vehicle on the left side",
@@ -384,7 +384,7 @@ LOADED[4] = {
                     "A give way line.",
                     "A stop line at a place where the road divides.",
                 ],
-                c: 2,
+                c: 0,
             },
             {
                 img: "images/signs/p4s38.jpg",
@@ -395,7 +395,7 @@ LOADED[4] = {
                     "A median line.",
                     "A lane marking.",
                 ],
-                c: 3,
+                c: 0,
             },
             {
                 img: "images/signs/p4s39.jpg",
@@ -406,7 +406,7 @@ LOADED[4] = {
                     "The motor car can go straight ahead or turn right.",
                     "The three-wheeler must turn right.",
                 ],
-                c: 0,
+                c: 1,
             },
             {
                 img: "images/signs/p4s40.jpg",
@@ -428,7 +428,7 @@ LOADED[4] = {
                     "A give way line.",
                     "A stop line at a place where the road divides.",
                 ],
-                c: 2,
+                c: 0,
             },
         ]
     },
@@ -489,7 +489,7 @@ LOADED[4] = {
                     "ඉදිරියෙන් වම් පැත්තට හැරවිය යුතුය.",
                     "වම් පැත්තට හරවා නවත්වන්න.",
                 ],
-                c: 0,
+                c: 2,
             },
             {
                 img: "images/signs/phs6.jpg",
@@ -522,7 +522,7 @@ LOADED[4] = {
                     "සියලුම වාහන සඳහා මාර්ගය වසා ඇත",
                     "කාර් සහ යතුරු පැදි ඇතුල්වීම තහනම්.",
                 ],
-                c: 1,
+                c: 2,
             },
             {
                 img: "images/signs/dws23.jpg",
@@ -653,7 +653,7 @@ LOADED[4] = {
                     "රථවාහන ගමනාගමනය ඇති දිශාවට මුහුණලාය.",
                     "රථවාහන තදබදය අවම දිශාවට මුහුණලාය.",
                 ],
-                c: 2,
+                c: 3,
             },
             {
                 q: "වාහනයක් නතරකර තැබිය හැකි ස්ථානයක් වන්නේ",
@@ -817,7 +817,7 @@ LOADED[4] = {
                     "මාර්ගය ඉඩ දෙනු රේඛාවයි.",
                     "මාර්ගය බෙදී යන ස්ථානයක පිහිටුවන නැවතුම් රේඛාවයි.",
                 ],
-                c: 2,
+                c: 0,
             },
             {
                 img: "images/signs/p4s38.jpg",
@@ -828,7 +828,7 @@ LOADED[4] = {
                     "මධ්‍ය රේඛාව.",
                     "මංතීරු සලකුණ.",
                 ],
-                c: 3,
+                c: 0,
             },
             {
                 img: "images/signs/p4s39.jpg",
@@ -839,18 +839,7 @@ LOADED[4] = {
                     "මෝටර් කාරයට කෙලින්ම ඉදිරියට යාමට හෝ දකුණට හැරවිය හැකිය.",
                     "ත්‍රීරෝද රථය අනිවාර්යෙන්ම දකුණට හැරවිය යුතුය.",
                 ],
-                c: 0,
-            },
-            {
-                img: "images/signs/p4s40.jpg",
-                q: "මෙහි තිබෙන මං සන්ධියේදී වමට හැරවීමට අදහස් කරන්නේ නම් පිළිවෙලින් A,B හා C වලදී කළයුතු වන්නේ",
-                o: [
-                    "නිරීෂණය, තීරණය කිරීම සහ ක්‍රියා කිරීම.",
-                    "තීරණය, සංඥා කිරීම සහ ක්‍රියා කිරීම.",
-                    "සංඥා කිරීම, තීරණය කිරීම සහ ක්‍රියා කිරීම.",
-                    "ඉහත සියල්ල නිවැරදිය.",
-                ],
-                c: 3,
+                c: 1,
             },
             {
                 img: "images/signs/p4s37.jpg",
@@ -861,7 +850,18 @@ LOADED[4] = {
                     "මාර්ගය ඉඩ දෙනු රේඛාවයි.",
                     "මාර්ගය බෙදී යන ස්ථානයක පිහිටුවන නැවතුම් රේඛාවයි.",
                 ],
-                c: 2,
+                c: 3,
+            },
+            {
+                img: "images/signs/p4s40.jpg",
+                q: "මෙහි තිබෙන මං සන්ධියේදී වමට හැරවීමට අදහස් කරන්නේ නම් පිළිවෙලින් A,B හා C වලදී කළයුතු වන්නේ",
+                o: [
+                    "නිරීෂණය, තීරණය කිරීම සහ ක්‍රියා කිරීම.",
+                    "තීරණය, සංඥා කිරීම සහ ක්‍රියා කිරීම.",
+                    "සංඥා කිරීම, තීරණය කිරීම සහ ක්‍රියා කිරීම.",
+                    "ඉහත සියල්ල නිවැරදිය.",
+                ],
+                c: 0,
             },
         ]
     },

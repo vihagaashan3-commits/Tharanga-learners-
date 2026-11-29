@@ -262,7 +262,7 @@ LOADED[3] = {
                     "You should reduce speed",
                     "You should sound the horn",
                 ],
-                c: 2,
+                c: 1,
             },
             {
                 img: "images/exam/ex8.jpg",
@@ -295,7 +295,7 @@ LOADED[3] = {
                     "A line marking the lane",
                     "A notice that a junction is ahead",
                 ],
-                c: 2,
+                c: 1,
             },
             {
                 img: "images/exam/ex8.jpg",
@@ -336,7 +336,7 @@ LOADED[3] = {
                     "Obstructs the driver's vision",
                     "May cause the front bumper to come off",
                 ],
-                c: 1,
+                c: 0,
             },
             {
                 q: "Whenever a driver drives a vehicle, keeping his driving licence with him",
@@ -692,7 +692,7 @@ LOADED[3] = {
                     "වේගය අඩුකල යුතුය",
                     "නලාව ශබ්ද කල යුතුය",
                 ],
-                c: 2,
+                c: 1,
             },
             {
                 img: "images/exam/ex8.jpg",
@@ -725,7 +725,7 @@ LOADED[3] = {
                     "ධාවන තීරුව සලකුණු කර ඇති රේඛාවයි",
                     "ඉදිරියෙන් මංසංධියක් ඇති බව දැන්වීමයි",
                 ],
-                c: 2,
+                c: 1,
             },
             {
                 img: "images/exam/ex8.jpg",
@@ -766,7 +766,7 @@ LOADED[3] = {
                     "රියදුරුගේ දර්ශනයට බාදා ඇතිවේ",
                     "ඉදිරිපස බෆරය ගැලවීමට ඉඩ ඇත",
                 ],
-                c: 1,
+                c: 0,
             },
             {
                 q: "රියදුරු විසින් වාහනයක් පදවන සෑම විටම තම රියදුරු බල පත්‍රය තමා සංතකයේ තබා ගැනීම",
@@ -1122,7 +1122,7 @@ LOADED[3] = {
                     "வேகத்தைக் குறைக்க வேண்டும்",
                     "ஹாரன் ஒலிக்க வேண்டும்",
                 ],
-                c: 2,
+                c: 1,
             },
             {
                 img: "images/exam/ex8.jpg",
@@ -1155,7 +1155,7 @@ LOADED[3] = {
                     "ஓட்டப் பாதையைக் குறிக்கும் கோடு",
                     "முன்னால் சந்திப்பு உள்ளது என்ற அறிவிப்பு",
                 ],
-                c: 2,
+                c: 1,
             },
             {
                 img: "images/signs/p3s28.jpg",
@@ -1196,7 +1196,7 @@ LOADED[3] = {
                     "ஓட்டுநரின் பார்வைக்குத் தடையாக இருக்கும்",
                     "முன் பம்பர் கழன்று விழ வாய்ப்புள்ளது",
                 ],
-                c: 1,
+                c: 0,
             },
             {
                 q: "ஓட்டுநர் ஒருவர் வாகனம் ஓட்டும் ஒவ்வொரு முறையும் தனது ஓட்டுநர் உரிமத்தைத் தன்னுடன் வைத்திருப்பது",
