@@ -64,7 +64,6 @@ const SHOPS = [
     link: "https://maps.app.goo.gl/BdUMm9Q6u4hBw8r89",
   },
 
-
   // add more shops by copying a block
 ];
 const SCHOOL = {
@@ -106,17 +105,13 @@ const COURSES = [
       "Group or individual classes",
       "Flexible class times",
       "Lady instructors available",
+      "Our Or Your Vehicle",
     ],
   },
   {
-    icon: "🔄",
-    title: "Refresher Course",
-    points: [
-      "For license holders",
-      "Car, van, three-wheeler, bike",
-      "Our vehicle or your own",
-      "Lady instructors available",
-    ],
+    icon: "🚌",
+    title: "Heavy Vehicles Course",
+    points: ["For license holders", "Bus , Lorry ", "Our vehicle "],
   },
   {
     icon: "🚛",
@@ -125,6 +120,16 @@ const COURSES = [
       "Train in our vehicles",
       "Longer training period",
       "Written test practice",
+    ],
+  },
+  {
+    icon: "🛵",
+    title: "Motor Bike only Course",
+    points: [
+      "Train in our vehicles",
+      "Specially For ladies",
+      "Written test practice",
+      "Lady instructors available",
     ],
   },
 ];
