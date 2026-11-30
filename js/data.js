@@ -68,7 +68,7 @@ const SHOPS = [
 ];
 const SCHOOL = {
   name: "Tharanga Learners Driving School",
-  phone: "+94 77 000 0000",
+  phone: "+94 91 223 4202",
   whatsapp: "94770000000", // country code + number, no + or spaces
   email: "info@yourschool.lk",
   branches: SHOPS.map((s) => s.name),
