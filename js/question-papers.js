@@ -1,7 +1,7 @@
 const COLS = [
-  { code: "en", name: "ENGLISH", hint: "Select a question paper", label: "Paper" },
-  { code: "si", name: "සිංහල", hint: "ප්‍රශ්න පත්‍රයක් තෝරාගන්න", label: "ප්‍රශ්න පත්‍ර" },
-  { code: "ta", name: "தமிழ்", hint: "வினாத்தாளைத் தேர்ந்தெடுக்கவும்", label: "காகிதம்" },
+  { code: "en", name: "ENGLISH", hint: "Select a question paper", label: "Paper", heavy: "Heavy Vehicle", hide: ["5"] },
+  { code: "si", name: "සිංහල", hint: "ප්‍රශ්න පත්‍රයක් තෝරාගන්න", label: "ප්‍රශ්න පත්‍ර", heavy: "බර වාහන ප්‍රශ්න පත්‍ර" },
+  { code: "ta", name: "தமிழ்", hint: "வினாத்தாளைத் தேர்ந்தெடுக்கவும்", label: "காகிதம்", heavy: "கனரக வாகன வினாத்தாள்கள்" },
 ];
 
 const T = {
@@ -52,7 +52,8 @@ function panel(name) {
 $("cols").innerHTML = COLS.map(
   (c) => `<div class="col-sm-4 text-center"><h2 class="ttl fs-6">${c.name}</h2><p class="muted small">${c.hint}</p>
   ${Object.keys(PAPER_FILES)
-      .map((p) => `<button class="card-x paper-btn" data-l="${c.code}" data-p="${p}">${c.label} | ${p}</button>`)
+      .filter((p) => !(c.hide || []).includes(p))
+      .map((p) => `<button class="card-x paper-btn" data-l="${c.code}" data-p="${p}">${p === "5" ? c.heavy : c.label + " | " + p}</button>`)
       .join("")}</div>`
 ).join("");
 
@@ -93,7 +94,7 @@ async function openIntro(l, p) {
   };
   img.src = DETAILS_IMG[l];
 
-  $("i-paper").textContent = `${x.paper} (${p})`;
+  $("i-paper").textContent = p === "5" ? COLS.find((c) => c.code === l).heavy : `${x.paper} (${p})`;
   $("start").textContent = x.start;
   panel("intro");
 }
